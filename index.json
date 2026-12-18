@@ -71,6 +71,18 @@
       "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/bo-dem-script.kapp",
       "size": 595,
       "sha256": "e70f6133f76b340f6e738cea7a5a01355533e8854e8b143404e4465573ecdee5"
+    },
+    {
+      "id": "phat-nhac-truc-tuyen",
+      "name": "Phát nhạc trực tuyến",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "Phát luồng âm thanh https mà bạn nhập vào danh sách đài. Ứng dụng không kèm sẵn nguồn nhạc nào.",
+      "category": "Âm thanh",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/phat-nhac-truc-tuyen.kapp",
+      "size": 903,
+      "sha256": "7a7c66886675ff7962b7157013496d83cbc2bced4353c2bc5b7ed6557cf33312"
     }
   ]
 }
