@@ -59,6 +59,18 @@
       "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/phim-tat-he-thong.kapp",
       "size": 631,
       "sha256": "92bdf2ac042ca5aafc1de6018125ad44688dc90faeab53a8891766ca120adca5"
+    },
+    {
+      "id": "bo-dem-script",
+      "name": "Bộ đếm lần mở",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "Đếm số lần bạn mở ứng dụng. Dữ liệu được lưu trong ổ ảo.",
+      "category": "Công cụ",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/bo-dem-script.kapp",
+      "size": 595,
+      "sha256": "e70f6133f76b340f6e738cea7a5a01355533e8854e8b143404e4465573ecdee5"
     }
   ]
 }
