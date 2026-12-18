@@ -1,0 +1,64 @@
+{
+  "apps": [
+    {
+      "id": "meo-ban-phim",
+      "name": "Mẹo bàn phím",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "Các phím tắt và mẹo gõ nhanh trên bàn phím ảo.",
+      "category": "Hệ thống",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/meo-ban-phim.kapp",
+      "size": 591,
+      "sha256": "3273b26e9101c807ff0c8b385f204c825e2d82d70c27b468dd916aead3fa4cd8"
+    },
+    {
+      "id": "bang-chu-cai-viet",
+      "name": "Bảng chữ cái tiếng Việt",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "29 chữ cái tiếng Việt, kèm ghi chú về dấu thanh.",
+      "category": "Học tập",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/bang-chu-cai-viet.kapp",
+      "size": 579,
+      "sha256": "b56e05eaadb43c37912562221cf7aa216bd8b8e2a9ee70a1d3433346aaeb2ae0"
+    },
+    {
+      "id": "thuoc-do-don-vi",
+      "name": "Đổi đơn vị đo",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "Bảng đổi nhanh giữa các đơn vị đo thường dùng.",
+      "category": "Công cụ",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/thuoc-do-don-vi.kapp",
+      "size": 501,
+      "sha256": "eb300ae63e0053823b0a737e4a0ea933ad37a3a02d4cec05fc33b115c218cf52"
+    },
+    {
+      "id": "loi-chuc-dip",
+      "name": "Lời chúc theo dịp",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "Chọn một dịp để xem lời chúc gợi ý.",
+      "category": "Đọc",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/loi-chuc-dip.kapp",
+      "size": 771,
+      "sha256": "be0fb1a716aec26b0949c5e1b11d807e6a96c7d4c67c9fa9538a18d5c136cead"
+    },
+    {
+      "id": "phim-tat-he-thong",
+      "name": "Phím tắt hệ thống",
+      "version": "1.0",
+      "versionCode": 1,
+      "author": "Hệ điều hành ảo",
+      "description": "Danh sách các mục chính trên màn hình chủ và cách mở nhanh.",
+      "category": "Tiện ích",
+      "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/phim-tat-he-thong.kapp",
+      "size": 631,
+      "sha256": "92bdf2ac042ca5aafc1de6018125ad44688dc90faeab53a8891766ca120adca5"
+    }
+  ]
+}
