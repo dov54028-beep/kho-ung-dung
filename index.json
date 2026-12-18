@@ -75,14 +75,14 @@
     {
       "id": "phat-nhac-truc-tuyen",
       "name": "Phát nhạc trực tuyến",
-      "version": "1.1",
-      "versionCode": 2,
+      "version": "1.2",
+      "versionCode": 3,
       "author": "Hệ điều hành ảo",
-      "description": "Phát luồng âm thanh https mà bạn nhập vào danh sách đài. Có sẵn danh sách trang nguồn nhạc Creative Commons. Không kèm sẵn luồng nhạc nào.",
+      "description": "Phát luồng âm thanh http hoặc https mà bạn nhập vào danh sách đài. Có sẵn danh sách trang nguồn nhạc Creative Commons. Không kèm sẵn luồng nhạc nào.",
       "category": "Âm thanh",
       "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/phat-nhac-truc-tuyen.kapp",
-      "size": 1296,
-      "sha256": "4aa120b3d686c8bfb9a40fc65148cb195be1b0fe714e701fecbf1e480437e404"
+      "size": 1313,
+      "sha256": "5ba53c867cc3ef652cabc17636f870583c6ead4c324c79cb89a0279dc9bb5af9"
     }
   ]
 }
