@@ -74,15 +74,15 @@
     },
     {
       "id": "phat-nhac-truc-tuyen",
-      "name": "Phát nhạc trực tuyến",
-      "version": "1.2",
-      "versionCode": 3,
+      "name": "Trình phát IPTV",
+      "version": "2.0",
+      "versionCode": 4,
       "author": "Hệ điều hành ảo",
-      "description": "Phát luồng âm thanh http hoặc https mà bạn nhập vào danh sách đài. Có sẵn danh sách trang nguồn nhạc Creative Commons. Không kèm sẵn luồng nhạc nào.",
+      "description": "Trình phát IPTV: đọc danh sách M3U và M3U8 từ liên kết http hoặc https, hoặc từ tệp trong bộ nhớ ảo. Thêm và xóa nguồn trong ứng dụng. Không kèm sẵn kênh nào.",
       "category": "Âm thanh",
       "url": "https://raw.githubusercontent.com/dov54028-beep/kho-ung-dung/main/apps/phat-nhac-truc-tuyen.kapp",
-      "size": 1313,
-      "sha256": "5ba53c867cc3ef652cabc17636f870583c6ead4c324c79cb89a0279dc9bb5af9"
+      "size": 2134,
+      "sha256": "545f4d5a724a47955f5e5e556ba029958624d00c23f952c6cbca227955bd49ae"
     }
   ]
 }
